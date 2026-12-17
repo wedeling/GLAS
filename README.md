@@ -10,6 +10,7 @@ Active Subspaces*, 2026, (submitted).
 * `regression_analytic.ipynb`: notebook on the analytic regression problem.
 * `regression_concrete.ipynb`: notebook on the UCI concrete compresssive strength problem.
 * `classification_reinvent.ipynb`: notebook on the REINVENT problem.
+* `optimizer_dependent_activity.py`: script comparing activity scores across optimizers for both regression problems and reproducing the figure in Appendix B.
 * `data/`: folder with SMILES training data and various precomputed coverage and eigenmodes results.
 * `utils/`: python module with various GLAS pytorch subroutines.
 * `pre_trained_models/`: folder containing the pre-trained REINVENT LSTM.
